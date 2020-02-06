@@ -1,0 +1,5 @@
+RailsでBootstrapとFont-AwesomeはWebpackerで今時っぽく使おう
+https://qiita.com/rhistoba/items/f724dae231d7e28bf477#bootstrap%E3%81%AE%E5%B0%8E%E5%85%A5
+
+Rails 6+Webpacker開発環境をJS強者ががっつりセットアップしてみた（翻訳）
+https://techracho.bpsinc.jp/hachi8833/2019_11_28/83678
