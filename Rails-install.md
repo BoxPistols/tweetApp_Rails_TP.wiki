@@ -16,3 +16,4 @@ https://github.com/BoxPistols/tweetApp_Rails_TP/commit/21b486f41e94a865864776f28
 関連記事
 - rails install
 https://qiita.com/TAByasu/items/47c6cfbeeafad39eda07#bundlerのインストール
+
