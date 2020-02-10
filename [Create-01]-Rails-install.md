@@ -17,3 +17,5 @@ https://github.com/BoxPistols/tweetApp_Rails_TP/commit/21b486f41e94a865864776f28
 - rails install
 https://qiita.com/TAByasu/items/47c6cfbeeafad39eda07#bundlerのインストール
 
+- Mysqlで新規作成
+https://qiita.com/reeenapi/items/9fc38c4f2f8186c78288
