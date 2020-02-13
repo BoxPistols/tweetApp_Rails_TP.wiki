@@ -9,6 +9,14 @@ https://techracho.bpsinc.jp/hachi8833/2019_11_28/83678
 - app/javascript/packs/application.js
 
 ```js
-import 'bootstrap'
+//import 'bootstrap'
+require("jquery");
+require("bootstrap");
+
 import '../src/application.scss'
+
 ```
+
+
+### Reload
+./bin/webpack-dev-server
