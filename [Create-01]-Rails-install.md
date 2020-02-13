@@ -19,3 +19,21 @@ https://qiita.com/TAByasu/items/47c6cfbeeafad39eda07#bundlerのインストー�
 
 - Mysqlで新規作成
 https://qiita.com/reeenapi/items/9fc38c4f2f8186c78288
+
+---
+
+## Cloneで作成
+
+環境設定
+https://qiita.com/kamillle/items/5a7befd0ebad47378832
+
+- 2.5.5で入れてから2.6.5だとうまくいく
+- gem install / gem update
+- bundle install
+
+DB作成
+https://techacademy.jp/magazine/7207
+
+- rake db:create
+- 一旦 2.5.5でないとbundleもうまくいかなかった
+
